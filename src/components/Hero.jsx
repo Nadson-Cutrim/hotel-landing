@@ -34,26 +34,26 @@ export default function Hero() {
 
         {/* LINKS DESKTOP */}
         <div className="hidden lg:flex items-center gap-8 font-manrope text-[14px] font-medium">
-          <a className="hover:opacity-80" href="#">Home</a>
+          <a className="hover:opacity-80" href="#">Inicio</a>
 
           <div className="flex items-center gap-1 hover:opacity-80 cursor-pointer">
-            Services
+            Serviços
             <ChevronDown size={16}/>
           </div>
 
-          <a className="hover:opacity-80" href="#">Reviews</a>
-          <a className="hover:opacity-80" href="#">Contact us</a>
+          <a className="hover:opacity-80" href="#">Avaliações</a>
+          <a className="hover:opacity-80" href="#">Contate-nos</a>
         </div>
 
         {/* ACTION BUTTONS */}
         <div className="hidden lg:flex items-center gap-4">
 
           <button className="px-4 py-2 rounded-lg border border-[#d4d4d4] bg-white text-[#171717] font-manrope font-semibold text-[14px]">
-            Sign In
+            Entrar
           </button>
 
           <button className="px-4 py-2 rounded-lg bg-primary text-[#fafafa] font-manrope font-semibold text-[14px] shadow-md hover:brightness-110">
-            Get Started
+            Comece agora mesmo
           </button>
 
         </div>
@@ -79,10 +79,10 @@ export default function Hero() {
             <X size={28}/>
           </button>
 
-          <a href="#">Home</a>
-          <a href="#">Services</a>
-          <a href="#">Reviews</a>
-          <a href="#">Contact us</a>
+          <a href="#">Inicio</a>
+          <a href="#">Serviços</a>
+          <a href="#">Avaliações</a>
+          <a href="#">Contate-nos</a>
 
         </div>
       )}
@@ -94,34 +94,33 @@ export default function Hero() {
         <div className="flex items-center gap-3 h-[38px] px-4 rounded-[10px] bg-[rgba(85,80,110,0.4)] backdrop-blur border border-[rgba(164,132,215,0.5)] font-cabin text-[14px]">
 
           <span className="bg-primary px-2 py-[2px] rounded-md">
-            New
+            Novo
           </span>
 
-          Say Hello to Datacore v3.2
+          Dê as boas-vindas ao Datacore v3.2
 
         </div>
 
         {/* HEADLINE */}
         <h1 className="font-serif mt-8 text-5xl lg:text-[96px] leading-[1.1] max-w-[1100px]">
-          Book your perfect stay instantly{" "}
-          <span className="italic">and</span> hassle-free
+          Reserve já a sua estadia perfeita!{"  "}<br/>
+          <span className="italic">e</span> sem complicações
         </h1>
 
         {/* SUBTEXT */}
         <p className="mt-6 max-w-[662px] text-[18px] font-inter text-white/70">
-          Discover handpicked hotels, resorts, and stays across your favorite
-          destinations. Enjoy exclusive deals, fast booking, and 24/7 support.
+         Descubra hotéis, resorts e hospedagens cuidadosamente selecionados nos seus destinos favoritos. Aproveite ofertas exclusivas, reservas rápidas e suporte 24 horas por dia, 7 dias por semana.
         </p>
 
         {/* CTA BUTTONS */}
         <div className="flex gap-4 mt-10 flex-wrap justify-center">
 
           <button className="px-6 py-3 rounded-[10px] bg-primary text-white font-cabin text-[16px] hover:brightness-110">
-            Book a Free Demo
+            Reserve uma demonstração gratuita
           </button>
 
           <button className="px-6 py-3 rounded-[10px] bg-darkpurple text-[#f6f7f9] font-cabin text-[16px] hover:brightness-110">
-            Get Started Now
+            Comece agora mesmo
           </button>
 
         </div>
